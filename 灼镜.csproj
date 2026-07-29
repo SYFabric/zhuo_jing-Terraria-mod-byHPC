@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+	  <AssemblyName>灼镜</AssemblyName>
+	  <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	</PropertyGroup>
+	<!-- References -->
+	<ItemGroup>
+		<Compile Include="Buff\horn.cs" />
+ 		<!-- 其他文件... -->
+	</ItemGroup>
+
+</Project>

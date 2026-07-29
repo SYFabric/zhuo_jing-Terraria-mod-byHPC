@@ -1,0 +1,6 @@
+﻿displayName = 灼镜（HPC）
+author = 火锅军团灼镜工作室（Hotpot Corp）
+version = 0.0.0.3
+/*hideCode = true
+hideResources = true
+includeSource = false*/

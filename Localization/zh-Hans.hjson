@@ -1,0 +1,387 @@
+Mods: {
+	灼镜: {
+		Buffs: {
+			horn: {
+				DisplayName: 鼓舞
+				Description:
+					'''
+					增加50%所有伤害，30%近战攻速，20%生命恢复
+					濒死时恢复满血
+					'''
+			}
+
+			buff1: {
+				DisplayName: 圣剑洗礼
+				Description: 你被圣光笼罩，每秒将流逝40血
+			}
+
+			slow: {
+				DisplayName: 龙痰
+				Description: 龙王的痰陷住了你
+			}
+		}
+
+		Items: {
+			BlueStone: {
+				Tooltip:
+					'''
+					增加移动速度，跳跃高度
+					增加1格召唤栏
+					免疫掉落伤害
+					允许玩家二段跳
+					用隐藏/可见切换模式
+					'''
+				DisplayName: 碧蓝石
+			}
+
+			CapsicumFrutescens: {
+				Tooltip:
+					'''
+					增加3%所有伤害
+					"我爱中国"
+					'''
+				DisplayName: 小米辣
+			}
+
+			MeteoriteDebris: {
+				Tooltip:
+					'''
+					在陨石矿的反应下出现的，闪烁着奇怪的光
+					增加无敌时间，增加所有伤害3%，增加所有暴击5%
+					'''
+				DisplayName: 陨石碎片
+			}
+
+			RedSachet: {
+				Tooltip:
+					'''
+					缓慢恢复生命
+					增加生命上限
+					'''
+				DisplayName: 红心香囊
+			}
+
+			SnowLionSoul: {
+				Tooltip:
+					'''
+					增加移动速度，跳跃高度,免疫击退
+					大幅增加最大召唤数量
+					大幅增加生命和魔法
+					可悬停，可无限飞行
+					不消耗魔力
+					用隐藏/可见切换普通/光速模式
+					'''
+				DisplayName: 雪域雄狮魂
+			}
+
+			ExampleBreastplate: {
+				Tooltip:
+					'''
+					神童给宁拜个早年嗷
+					免疫绝大部分debuff（包括但不限于混沌杖的混沌效果，肉山的恐惧效果）
+					增加巨量生命上限
+					极大幅增加回血能力
+					'''
+				DisplayName: 神童之庇护
+			}
+
+			ExampleHelmet: {
+				Tooltip:
+					'''
+					这个滑稽的背面是湿的
+					"整个宇宙将为你闪烁"
+					'''
+				DisplayName: 小布之馈赠
+			}
+
+			ExampleLeggings: {
+				Tooltip:
+					'''
+					这是一个被魔改了的护腿
+					玩家在移动的时候增加5%全部伤害
+					'''
+				DisplayName: 模板护腿
+			}
+
+			Born: {
+				Tooltip:
+					'''
+					勇敢牛马，不怕困难
+					使用后需放置于背包中刷新cd
+					'''
+				DisplayName: 冲锋号
+			}
+
+			ImmortalRail: {
+				Tooltip:
+					'''
+					"可悲的离水之鱼，这将是你第一次也是最后一次见到这伟大的铁轨"
+					处于该领域的敌怪只能受到来自该领域的伤害
+					'''
+				DisplayName: 不朽铁轨
+			}
+
+			FTHJ: {
+				Tooltip:
+					'''
+					左右键切换魔法/近战模式
+					大丈夫生于天地间，岂能郁郁久居人下！
+					'''
+				DisplayName: 方天画戟
+			}
+
+			GodOfTime: {
+				Tooltip:
+					'''
+					时间的掌控神，为十神之一。传说拥有此剑就相当于拥有了天下。
+					f1键可以将时间改为白天
+					f2键可以将时间改为黑夜
+					白天近战是秒天秒地的存在黑夜远程是刹神的存在
+					'''
+				DisplayName: 时间掌控神
+			}
+
+			Redlion: {
+				Tooltip:
+					'''
+					看，是红烧狮子头哦
+					红烧狮子头超级美味
+					等等，里面还有张纸条，上面写了啥
+					"小布牛逼！"
+					'''
+				DisplayName: 红烧狮子头
+			}
+
+			ImmortalStar: {
+				Tooltip:
+					'''
+					我一直知道，天空中划过的落星，
+					总有一颗是属于那个战士的!
+					'''
+				DisplayName: 不陨天杵
+			}
+
+			Peasgun: {
+				Tooltip:
+					'''
+					很适合用来打僵尸
+					枪杆上留着它的原主人写的一段话：
+					"外币外币？外币巴布，娃娃肉！"
+					'''
+				DisplayName: 豌豆炮
+			}
+
+			Ruins: {
+				Tooltip:
+					'''
+					一座纪念碑
+					还有一件事，不管你信不信，这真的是把弓
+					'''
+				DisplayName: 废墟
+			}
+
+			LotusFan: {
+				Tooltip:
+					'''
+					她被迫沉默了太久，这到底是谁的错
+					迅速投出莲花瓣，攻击到敌人后炸开成更多的莲花瓣
+					有几率在玩家（使用者）周围生成荷盾（20%生成，敌人触碰到荷盾击退受伤荷盾消失，盾可叠加）
+					拖尾滞留弹幕，玩家（同队伍）碰到恢复10生命
+					当生命低于50时莲花盾的生成几率变为30%
+					'''
+				DisplayName: 荷莲扇
+			}
+
+			残疾剑: {
+				Tooltip:
+					'''
+					光泽褪去
+					曾经的剑渐渐露出的真面目
+					使用以召唤七分剑体
+					请勿在七分剑体存活的情况下使用，否则会减少物品数量但是不会召唤第二个七分剑体
+					'''
+				DisplayName: 生锈的剑
+			}
+
+			BlueSachet: {
+				DisplayName: 蓝花香囊
+				Tooltip:
+					'''
+					缓慢恢复魔力
+					增加魔力上限
+					'''
+			}
+
+			ButterflyLoveFlowers: {
+				DisplayName: 蝶恋花
+				Tooltip: 枝上柳绵吹又少，天涯何处无芳草
+			}
+
+			Lightjudge: {
+				DisplayName: 拂晓之审判
+				Tooltip: 东曦既驾，审判开始
+			}
+
+			MoonLoveStory: {
+				DisplayName: 望舒情诗
+				Tooltip: 上面书写着一段不为人知的爱情故事
+			}
+
+			灯笼Lantern: {
+				DisplayName: 灯笼
+				Tooltip: 传统灯笼，似乎
+			}
+
+			Last: {
+				DisplayName: 灵墟碎片
+				Tooltip: 宇宙的灵气在其中旋转
+			}
+
+			SoulYinYang: {
+				DisplayName: 阴阳之魂
+				Tooltip: 精炼的光暗元素
+			}
+
+			Baguette: {
+				DisplayName: 法棍
+				Tooltip: 这个东西会让你的牙齿痛不堪言
+			}
+
+			Cards: {
+				DisplayName: 卡牌
+				Tooltip: 为什么全是一个花色？或许是画师偷懒了
+			}
+
+			DragonSpring: {
+				DisplayName: 龙泉
+				Tooltip: 从天而降一条傻龙
+			}
+
+			FAQ: {
+				DisplayName: 战旗
+				Tooltip: ""
+			}
+
+			Icemourne: {
+				DisplayName: 霜之哀伤
+				Tooltip: 克尔苏加德的灵魂神秘地告诉阿尔萨斯，不要相信恐惧魔王。
+			}
+
+			SeaTyrant: {
+				DisplayName: 海洋暴君
+				Tooltip: ""
+			}
+
+			SoybeanFirsbee: {
+				DisplayName: 流汗黄豆
+				Tooltip: 你寄吧谁啊
+			}
+
+			Viper: {
+				DisplayName: 竹叶青
+				Tooltip: 它好像是活的
+			}
+
+			DragonKingAngry: {
+				DisplayName: 龙王之怒
+				Tooltip: 渔夫大闹龙王庙后的产物
+			}
+
+			Killstar: {
+				DisplayName: 死星杀手
+				Tooltip: 撕破黑夜释放光明
+			}
+
+			Nightbreaker: {
+				DisplayName: 暮霭之毁灭
+				Tooltip: 夕日欲颓，毁灭不止
+			}
+
+			Storm: {
+				DisplayName: 暴风骤雨
+				Tooltip: 腾天倒地，驱雷奔云
+			}
+
+			SuperPeasgun: {
+				DisplayName: 镭射豌豆狙击枪
+				Tooltip: 八百里之外一枪干掉鬼子的机枪手
+			}
+
+			Sprinkler: {
+				DisplayName: 极限净化器
+				Tooltip: ""
+			}
+
+			Paperdart: {
+				DisplayName: 纸飞镖
+				Tooltip: 出走的那个雨夜
+			}
+
+			X: {
+				DisplayName: 灼镜
+				Tooltip: ZERO
+			}
+		}
+
+		NPCs: {
+			NPC1.DisplayName: 野兽史莱姆
+
+			XSBrid: {
+				DisplayName: 学神鸽鸽
+
+				TownNPCMood: {
+					Content: 我很满足。
+					NoHome: 我讨厌没有家。
+					FarFromHome: 我离家太远了。
+					LoveSpace: 我非常喜欢有这么大的空间。
+					DislikeCrowded: 我不喜欢这么拥挤。
+					HateCrowded: 我讨厌这么拥挤。
+					LikeNPC_Princess: 我喜欢 {NPCName}。
+					Princess_LovesNPC: 我喜欢 {NPCName}。
+				}
+			}
+
+			七分剑体.DisplayName: 七分剑体
+		}
+
+		Projectiles: {
+			Butterfiy.DisplayName: 枯叶蝶
+			CardP.DisplayName: Card P
+			CardP2.DisplayName: Card P2
+			DS.DisplayName: DS
+			DS1.DisplayName: DS1
+			FTHJ1.DisplayName: FTHJ1
+			FTHJ2.DisplayName: FTHJ2
+			grass1.DisplayName: grass1
+			grass2.DisplayName: grass2
+			grass3.DisplayName: grass3
+			grass4.DisplayName: grass4
+			test.DisplayName: test
+			kulou.DisplayName: kulou
+			Light.DisplayName: Light
+			moon.DisplayName: moon
+			moon2.DisplayName: moon2
+			Paperdart.DisplayName: Paperdart
+			Rail.DisplayName: Rail
+			Rail2.DisplayName: Rail2
+			rain.DisplayName: rain
+			SeaTyrant.DisplayName: Sea Tyrant
+			SeaTyrant1.DisplayName: Sea Tyrant1
+			SoybeanFirsbee.DisplayName: Soybean Firsbee
+			Star.DisplayName: Star
+			Storm.DisplayName: Storm
+			Storm1.DisplayName: Storm1
+			TimeTrajectory.DisplayName: TT
+			TimeTrajectoryS.DisplayName: TT
+			Venom.DisplayName: Venom
+			Venom1.DisplayName: Venom1
+			Water.DisplayName: Water
+			Water2.DisplayName: Water2
+			X.DisplayName: ZERO
+			Zero.DisplayName: Zero
+			剑体弹幕.DisplayName: 剑体弹幕
+			星星波.DisplayName: 星星波
+			火焰Frie.DisplayName: 火焰
+		}
+	}
+}

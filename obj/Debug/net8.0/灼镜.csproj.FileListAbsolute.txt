@@ -1,0 +1,3 @@
+C:\Users\月\Documents\My Games\Terraria\tModLoader\ModSources\灼镜\obj\Debug\net8.0\灼镜.csproj.AssemblyReference.cache
+C:\Users\月\Documents\My Games\Terraria\tModLoader\ModSources\灼镜\obj\Debug\net8.0\灼镜.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\月\Documents\My Games\Terraria\tModLoader\ModSources\灼镜\obj\Debug\net8.0\灼镜.csproj.CoreCompileInputs.cache
